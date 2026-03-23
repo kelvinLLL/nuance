@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated pipeline outputs
+data/raw/*.json
+data/normalized/*.json
+data/rankings/*.json
+data/state/entities.json
+generated/api/*.json
+generated/api/domains/*.json
+generated/api/items/*.json
+generated/api/overview/*.json
+generated/api/snapshots/*.json
+generated/docs/daily/*.mdx
+generated/docs/domains/*.mdx
+generated/docs/home.mdx
+generated/docs/items/*.md
+generated/docs/methodology.mdx
+
+# Docusaurus / Node
+site/node_modules/
+site/build/
+site/.docusaurus/
+
+# macOS
+.DS_Store
+

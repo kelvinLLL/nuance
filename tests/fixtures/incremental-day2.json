@@ -1,0 +1,22 @@
+[
+  {
+    "source": "github",
+    "external_id": "acme/agentkit",
+    "title": "AgentKit",
+    "url": "https://github.com/acme/agentkit",
+    "summary": "A lightweight framework for agent workflows that keeps gaining attention.",
+    "observed_on": "2026-03-23",
+    "signals": {
+      "stars": 220,
+      "forks": 31,
+      "watchers": 12
+    },
+    "metadata": {
+      "domain_hint": "ai",
+      "pushed_at": "2026-03-23"
+    },
+    "kind_hint": "repository",
+    "tags": ["ai", "agent", "framework"]
+  }
+]
+

@@ -1,0 +1,17 @@
+[
+  {
+    "source": "rss",
+    "external_id": "special-title-1",
+    "title": "Albert Einstein’s brain: What have scientists discovered?",
+    "url": "https://example.com/albert-einstein-brain",
+    "summary": "<p>A psychology-flavored article with punctuation that breaks unquoted YAML front matter.</p>",
+    "signals": {
+      "engagement": 8
+    },
+    "metadata": {
+      "domain_hint": "psychology"
+    },
+    "kind_hint": "article",
+    "tags": ["psychology", "brain"]
+  }
+]

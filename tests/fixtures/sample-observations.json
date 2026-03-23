@@ -1,0 +1,109 @@
+[
+  {
+    "source": "github",
+    "external_id": "facebook/docusaurus",
+    "title": "Docusaurus",
+    "url": "https://github.com/facebook/docusaurus",
+    "summary": "A static site generator that turns documentation into a polished frontend experience.",
+    "signals": {
+      "stars": 64200,
+      "forks": 8100,
+      "watchers": 320
+    },
+    "metadata": {
+      "canonical_key": "topic:docusaurus",
+      "canonical_url": "https://docusaurus.io",
+      "entity_title": "Docusaurus",
+      "entity_summary": "A docs-first frontend framework that is now strong enough to treat documentation as a product surface, not a sidecar.",
+      "domain_hint": "programming",
+      "pushed_at": "2026-03-21"
+    },
+    "kind_hint": "repository",
+    "tags": ["documentation", "static site generator", "react"]
+  },
+  {
+    "source": "hacker-news",
+    "external_id": "4440001",
+    "title": "Docusaurus keeps getting better for developer docs",
+    "url": "https://docusaurus.io/docs",
+    "summary": "Discussion around using Docusaurus as a frontend-grade documentation experience.",
+    "signals": {
+      "score": 188,
+      "comments": 72
+    },
+    "metadata": {
+      "canonical_key": "topic:docusaurus",
+      "canonical_url": "https://docusaurus.io",
+      "entity_title": "Docusaurus",
+      "entity_summary": "A docs-first frontend framework that is now strong enough to treat documentation as a product surface, not a sidecar.",
+      "domain_hint": "programming"
+    },
+    "kind_hint": "tool",
+    "tags": ["docs", "frontend", "developer experience"]
+  },
+  {
+    "source": "semantic-scholar",
+    "external_id": "paper-open-agents",
+    "title": "Agentic Browsing with Open-World Benchmarks",
+    "url": "https://www.semanticscholar.org/paper/paper-open-agents",
+    "summary": "A new benchmark paper on agents that browse and complete multi-step tasks.",
+    "signals": {
+      "citations": 84,
+      "influential_citations": 13
+    },
+    "metadata": {
+      "domain_hint": "ai"
+    },
+    "kind_hint": "paper",
+    "tags": ["agents", "benchmark", "llm"]
+  },
+  {
+    "source": "rss",
+    "external_id": "huggingface-blog-1",
+    "title": "Reasoning models are getting cheaper to run",
+    "url": "https://huggingface.co/blog/reasoning-costs",
+    "summary": "A practical analysis of why smaller reasoning stacks are becoming useful in production.",
+    "signals": {
+      "engagement": 21
+    },
+    "metadata": {
+      "domain_hint": "ai"
+    },
+    "kind_hint": "article",
+    "tags": ["ai", "reasoning", "inference"]
+  },
+  {
+    "source": "rss",
+    "external_id": "psypost-1",
+    "title": "Mental contrasting improves motivation in a new psychology study",
+    "url": "https://www.psypost.org/mental-contrasting-motivation",
+    "summary": "A fresh research digest covering a psychological intervention with practical upside.",
+    "signals": {
+      "engagement": 14
+    },
+    "metadata": {
+      "domain_hint": "psychology"
+    },
+    "kind_hint": "article",
+    "tags": ["psychology", "motivation", "study"]
+  },
+  {
+    "source": "github",
+    "external_id": "all-hands-ai/openhands",
+    "title": "OpenHands",
+    "url": "https://github.com/All-Hands-AI/OpenHands",
+    "summary": "An open platform for software agents that can handle real engineering tasks.",
+    "signals": {
+      "stars": 58300,
+      "forks": 6400,
+      "watchers": 420
+    },
+    "metadata": {
+      "domain_hint": "ai",
+      "pushed_at": "2026-03-22"
+    },
+    "kind_hint": "repository",
+    "tags": ["ai", "agents", "developer tools"]
+  }
+]
+

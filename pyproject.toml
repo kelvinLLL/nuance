@@ -1,0 +1,24 @@
+[project]
+name = "novel-nuance"
+version = "0.1.0"
+description = "Daily discovery pipeline for interesting high-value items across AI, programming, and psychology."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+novel-nuance = "pipelines.run:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pipelines"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/README.md",
+  "/pipelines",
+  "/tests",
+]

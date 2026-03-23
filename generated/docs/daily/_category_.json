@@ -1,0 +1,9 @@
+{
+  "label": "Daily",
+  "link": {
+    "slug": "/daily",
+    "title": "Daily Snapshots",
+    "type": "generated-index"
+  },
+  "position": 30
+}

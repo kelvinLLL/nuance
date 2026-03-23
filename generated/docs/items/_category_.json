@@ -1,0 +1,9 @@
+{
+  "label": "Items",
+  "link": {
+    "slug": "/items",
+    "title": "Tracked Items",
+    "type": "generated-index"
+  },
+  "position": 20
+}

@@ -1,0 +1,221 @@
+:root {
+  --ifm-color-primary: #1f5b4f;
+  --ifm-color-primary-dark: #19493f;
+  --ifm-color-primary-darker: #143c34;
+  --ifm-color-primary-light: #2c7666;
+  --ifm-color-primary-lighter: #3a8f7d;
+  --ifm-background-color: #f7f1e6;
+  --ifm-navbar-background-color: rgba(247, 241, 230, 0.88);
+  --ifm-footer-background-color: #15231f;
+  --ifm-code-font-size: 95%;
+  --ifm-heading-color: #162520;
+  --nn-ink: #162520;
+  --nn-accent-warm: #d96a2f;
+  --nn-accent-cool: #245c84;
+  --nn-sand: #f2e5cf;
+  --nn-card: rgba(255, 251, 245, 0.92);
+  --nn-border: rgba(22, 37, 32, 0.12);
+}
+
+html[data-theme='light'] body {
+  background:
+    radial-gradient(circle at top left, rgba(217, 106, 47, 0.15), transparent 28%),
+    radial-gradient(circle at top right, rgba(36, 92, 132, 0.18), transparent 26%),
+    linear-gradient(180deg, #fbf6ed 0%, #f6efe1 42%, #f1e6d2 100%);
+  color: var(--nn-ink);
+}
+
+.navbar {
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(22, 37, 32, 0.08);
+}
+
+.theme-doc-markdown {
+  max-width: 1160px;
+}
+
+.nn-board-shell {
+  display: grid;
+  gap: 2rem;
+}
+
+.nn-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+  gap: 1.5rem;
+  padding: 2rem;
+  border: 1px solid var(--nn-border);
+  border-radius: 28px;
+  background: linear-gradient(135deg, rgba(255, 247, 235, 0.96), rgba(248, 241, 232, 0.76));
+  box-shadow: 0 18px 50px rgba(38, 44, 33, 0.08);
+}
+
+.nn-kicker {
+  margin-bottom: 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--nn-accent-warm);
+}
+
+.nn-hero h1 {
+  margin: 0;
+  font-size: clamp(2.4rem, 4vw, 4.25rem);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+}
+
+.nn-hero-copy {
+  max-width: 55ch;
+  margin-top: 1rem;
+  font-size: 1.05rem;
+}
+
+.nn-hero-stats {
+  display: grid;
+  gap: 0.9rem;
+  align-content: start;
+}
+
+.nn-hero-stats div {
+  padding: 1rem 1.1rem;
+  border-radius: 20px;
+  border: 1px solid rgba(22, 37, 32, 0.08);
+  background: rgba(255, 255, 255, 0.68);
+}
+
+.nn-hero-stats span,
+.nn-score-grid dt {
+  display: block;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: rgba(22, 37, 32, 0.68);
+}
+
+.nn-hero-stats strong,
+.nn-score-grid dd {
+  margin: 0.4rem 0 0;
+  font-size: 1.4rem;
+}
+
+.nn-section {
+  display: grid;
+  gap: 1rem;
+}
+
+.nn-section-header h2 {
+  margin-bottom: 0.2rem;
+}
+
+.nn-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.nn-card {
+  display: grid;
+  gap: 0.85rem;
+  padding: 1.2rem;
+  border-radius: 24px;
+  border: 1px solid var(--nn-border);
+  background: var(--nn-card);
+  box-shadow: 0 12px 30px rgba(38, 44, 33, 0.06);
+}
+
+.nn-section-warm .nn-card {
+  background: linear-gradient(180deg, rgba(255, 247, 240, 0.96), rgba(255, 252, 249, 0.92));
+}
+
+.nn-section-cool .nn-card {
+  background: linear-gradient(180deg, rgba(239, 246, 252, 0.95), rgba(250, 252, 255, 0.92));
+}
+
+.nn-card h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.1;
+}
+
+.nn-card h3 a {
+  color: var(--nn-ink);
+  text-decoration: none;
+}
+
+.nn-card h3 a:hover {
+  text-decoration: underline;
+}
+
+.nn-card-topline,
+.nn-chip-row,
+.nn-source-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.nn-rank,
+.nn-kind,
+.nn-chip,
+.nn-source {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.nn-rank {
+  background: rgba(217, 106, 47, 0.14);
+  color: var(--nn-accent-warm);
+}
+
+.nn-kind {
+  background: rgba(36, 92, 132, 0.12);
+  color: var(--nn-accent-cool);
+}
+
+.nn-chip {
+  background: rgba(31, 91, 79, 0.12);
+  color: #18463d;
+}
+
+.nn-source {
+  background: rgba(22, 37, 32, 0.08);
+  color: rgba(22, 37, 32, 0.75);
+}
+
+.nn-score-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.nn-score-grid div {
+  padding: 0.7rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.62);
+}
+
+.nn-empty {
+  padding: 1rem 1.2rem;
+  border-radius: 18px;
+  border: 1px dashed rgba(22, 37, 32, 0.24);
+  background: rgba(255, 255, 255, 0.55);
+}
+
+@media (max-width: 996px) {
+  .nn-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .nn-score-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

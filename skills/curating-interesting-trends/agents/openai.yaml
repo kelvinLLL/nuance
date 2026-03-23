@@ -1,0 +1,4 @@
+interface:
+  display_name: "Curate Interesting Trends"
+  short_description: "Daily trend tracker for ideas"
+  default_prompt: "Use $curating-interesting-trends to discover and rank interesting high-value items, refresh them incrementally, and publish the result as a Docusaurus docs site."
