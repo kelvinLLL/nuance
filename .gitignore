@@ -3,6 +3,7 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.env.local
 
 # Generated pipeline outputs
 data/raw/*.json
@@ -27,4 +28,3 @@ site/.docusaurus/
 
 # macOS
 .DS_Store
-
